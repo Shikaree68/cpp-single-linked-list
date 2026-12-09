@@ -2,6 +2,7 @@
 
 # cpp-single-linked-list
 
+[![CI](https://github.com/Shikaree68/cpp-single-linked-list/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-single-linked-list/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Учебная реализация односвязного списка `SingleLinkedList<T>` с фиктивным
